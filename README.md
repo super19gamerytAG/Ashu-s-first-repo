@@ -1,2 +1,2 @@
 # Ashu-s-first-repo
-This is a simple student tracker
+This is a simple STUDENT MANAGEMENT program
